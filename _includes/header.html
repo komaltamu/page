@@ -1,19 +1,31 @@
 <div id="particles-js">
   <div class="header">
+      <div class="hero-avatar-wrap">
+        <img class="hero-avatar" src="{{ "/assets/img/komal-tamu-portrait.jpg" | prepend: site.baseurl }}" alt="Komal Ilyas — Doctoral Researcher at Texas A&M University" />
+      </div>
+      <a class="hero-fellow-badge" href="{{ site.tamu_news_url }}" target="_blank" rel="noopener noreferrer">
+        <i class="fa fa-trophy" aria-hidden="true"></i> NSF CSGrad4Us Doctoral Fellow · Featured in Texas A&amp;M Engineering News &rarr;
+      </a>
       <h1>
         <span class="site-title">{{site.username}}</span>
         <span class="site-description">{{site.user_title}}</span>
       </h1>
+      <p class="hero-sub-affil">
+        Adversarial Machine Learning &bull; Biomedical Signal Processing &bull; SPIES Lab &amp; CARES Lab
+      </p>
       <div class="header-icons">
-        <a aria-label="Send email" href="#"><i class="icon fa fa-envelope"></i></a>
-        <a aria-label="My Twitter" target="_blank" href="#"><i class="icon fa fa-twitter" aria-hidden="true"></i></a>
-        <a aria-label="My Google Plus" target="_blank" href="#"><i class="icon fa fa-google-plus" aria-hidden="true"></i></a>
-        <a aria-label="My Github" target="_blank" href="#"><i class="icon fa fa-github-alt" aria-hidden="true"></i></a>
+        <a aria-label="Send email to Komal Ilyas" title="Email" href="mailto:{{site.email}}"><i class="icon fa fa-envelope"></i></a>
+        <a aria-label="LinkedIn Profile" title="LinkedIn" target="_blank" rel="noopener noreferrer" href="{{site.linkedin_url}}"><i class="icon fa fa-linkedin" aria-hidden="true"></i></a>
+        <a aria-label="GitHub Profile" title="GitHub (@{{site.github_username}})" target="_blank" rel="noopener noreferrer" href="https://github.com/{{site.github_username}}"><i class="icon fa fa-github-alt" aria-hidden="true"></i></a>
+        <a aria-label="Texas A&M SPIES Lab" title="TAMU SPIES Lab" target="_blank" rel="noopener noreferrer" href="{{site.spies_url}}"><i class="icon fa fa-university" aria-hidden="true"></i></a>
       </div>
-      <div class="header-links">
-        <a class="link" href="#about" data-scroll>About Me</a>
+      <nav class="header-links" aria-label="Primary sections">
+        <a class="link" href="#about" data-scroll>About</a>
+        <a class="link" href="#research" data-scroll>Methodology &amp; Results</a>
+        <a class="link" href="#publications" data-scroll>Publications</a>
+        <a class="link" href="#experience" data-scroll>Experience &amp; Education</a>
         <a class="link" href="#projects" data-scroll>Projects</a>
-      </div>
+      </nav>
   </div>
-  <a class="down" href="#about" data-scroll><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
+  <a class="down" href="#about" data-scroll aria-label="Scroll to About section"><i class="icon fa fa-chevron-down" aria-hidden="true"></i></a>
 </div>

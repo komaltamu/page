@@ -1,55 +1,76 @@
 <div class="user-details">
-  <h1> Projects </h1>
+  <span class="section-eyebrow">Open-Source &amp; Engineering Portfolio</span>
+  <h1>Projects</h1>
+  <p class="section-subtitle">Selected machine learning, biomedical imaging, optimization, and systems engineering projects.</p>
 </div>
+
+<!-- Additional Recent Research & Deep Learning Repos -->
+<div class="featured-repos-grid">
+  <div class="repo-card">
+    <span class="repo-tag">Biomedical AI &middot; PyTorch</span>
+    <h3>ACANet: Single-Lead ECG Sleep Apnea Attention</h3>
+    <p>Autonomic-constrained attention network leveraging cardiac rhythm priors for single-lead ECG sleep apnea detection.</p>
+    <a class="project-link" href="https://github.com/komaltamu/ACANet" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+  <div class="repo-card">
+    <span class="repo-tag">Computer Vision &middot; Mask R-CNN</span>
+    <h3>Deep Crack Segmentation via Mask R-CNN &amp; FPN</h3>
+    <p>Multi-scale Feature Pyramid Network anchor decoding and pixel-level instance segmentation in PyTorch.</p>
+    <a class="project-link" href="https://github.com/komaltamu/DeepCrackSegmentation-using-Mask-R-CNN" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+  <div class="repo-card">
+    <span class="repo-tag">NLP &amp; Deep Learning &middot; Seq2Seq</span>
+    <h3>Neural Machine Translation (GRU Encoder-Decoder)</h3>
+    <p>1024-dimensional latent GRU sequence-to-sequence translation architecture with early-stopping optimization.</p>
+    <a class="project-link" href="https://github.com/komaltamu/Encoder-Decoder-Recurrent-Neural-Network" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+  </div>
+</div>
+
+<!-- Original Portfolio Projects (Preserved & Links Fixed) -->
 <div class="user-projects">
   <div class="images-right">
-    <img alt="mountains" src="{{ "/assets/img/skate.jpg" | prepend: site.baseurl }}" />
+    <img alt="Amazon Last Mile Delivery Routing" src="{{ "/assets/img/skate.jpg" | prepend: site.baseurl }}" />
   </div>
   <div class="contents">
-    <h3> Mimic Traveling Salesman Problem with Unknown Edge Costs for Amazon Last Mile Delivery</h3>
-    <ul>
-       <p> Inverse Reinforcement Learning, Data Analysis,Traveling Salesman Problem, Machine Learning </p>   
-    </ul>
-    <p> Loss function optimzation inspired by inverse reinforcement learning for unknown edge costs. MTSP algorithm approximates edge costs through the provided route demonstrations. Proposed Algorithms achieve a lower TS score by minimizing the proposed loss function.</p>
-    <a class="project-link" href="#">Check it out</a>
+    <h3>Mimic Traveling Salesman Problem with Unknown Edge Costs for Amazon Last Mile Delivery</h3>
+    <p class="project-skills">Inverse Reinforcement Learning &bull; Data Analysis &bull; Traveling Salesman Problem &bull; Machine Learning</p>
+    <p>Loss function optimization inspired by inverse reinforcement learning for unknown edge costs. MTSP algorithm approximates edge costs through the provided route demonstrations. Proposed algorithms achieve a lower TS score by minimizing the proposed loss function.</p>
+    <a class="project-link" href="https://github.com/komaltamu/team_texas_amz_routing" target="_blank" rel="noopener noreferrer">Check it out</a>
   </div>
 </div>
+
 <div class="user-projects">
   <div class="images-left">
-    <img alt="echocardio" src="{{ "/assets/img/echocardio.jpg" | prepend: site.baseurl }}" />
+    <img alt="Echocardiographic Segmentation" src="{{ "/assets/img/echocardio.jpg" | prepend: site.baseurl }}" />
   </div>
   <div class="contents-right">
-    <h3> Automatic Segmentation of Echocardiographic Images Using Machine Learning</h3>
-    <ul>
-       <p> Image Segmentation, U-Net Architecture, SE-GAN, Data Preprocessing</p>   
-    </ul>
-    <p> U-net, and segAN were trained and evaluated to calculate clinical parameters of the boundary of left ventricle mayocardium that  needs to be identified (segmented) from the images. Physiological parameters were calculated Two-dimensional echocardiography and dice metrics showed improved results for both models.</p>
-    <a class="project-link" href="#">Check it out</a>
+    <h3>Automatic Segmentation of Echocardiographic Images Using Machine Learning</h3>
+    <p class="project-skills">Image Segmentation &bull; U-Net Architecture &bull; SegAN &bull; Data Preprocessing</p>
+    <p>U-Net and SegAN were trained and evaluated to delineate clinical boundaries of the left-ventricle myocardium from 2D echocardiographic images. Physiological parameters were calculated and Dice metrics demonstrated strong improvements across both models.</p>
+    <a class="project-link" href="https://github.com/komaltamu?tab=repositories" target="_blank" rel="noopener noreferrer">Check it out</a>
   </div>
 </div>
+
 <div class="user-projects">
   <div class="images-right">
-    <img alt="arima" src="{{ "/assets/img/arima.jpg" | prepend: site.baseurl }}" />
+    <img alt="ARIMA CO2 Forecasting" src="{{ "/assets/img/arima.jpg" | prepend: site.baseurl }}" />
   </div>
   <div class="contents-left">
-    <h3> Time Series Analysis on Carbon dioxide Emissions using ARIMA</h3>
-    <ul>
-      <p>  Non-Stationarity, ARIMA, Data Wrangling </p>
-    </ul>
-    <p>Carbon dioxide emissions are the primary driver of global climate change. Autoregressive integrated moving average model is employed to forecast Carbondioxide (CO2) emissions for annual emissions by country based on emissions and historical contribution factors.</p>
-    <a class="project-link" href="#">Check it out</a>
+    <h3>Time Series Analysis on Carbon Dioxide Emissions using ARIMA</h3>
+    <p class="project-skills">Non-Stationarity &bull; ARIMA &bull; Data Wrangling</p>
+    <p>Carbon dioxide emissions are the primary driver of global climate change. An Autoregressive Integrated Moving Average (ARIMA) model is employed to forecast annual CO<sub>2</sub> emissions by country based on historical contribution factors.</p>
+    <a class="project-link" href="https://github.com/komaltamu/Data-Visualization" target="_blank" rel="noopener noreferrer">Check it out</a>
   </div>
 </div>
+
 <div class="user-projects">
   <div class="images-left">
-    <img alt="skate" src="{{ "/assets/img/mountains.jpg" | prepend: site.baseurl }}" />
+    <img alt="Protein Active Site Prediction" src="{{ "/assets/img/mountains.jpg" | prepend: site.baseurl }}" />
   </div>
   <div class="contents-right">
-    <h3> Protein Active Site Prediction for Early Drug Discovery and Designing</h3>
-    <ul>
-      <p> KNN, XGBoost, SVM and Random Forest</p>
-    </ul>
-    <p>Adenosine triphosphate (ATP) is an energy compound present in living organisms.Using 2-mer as feature vectors, this research work trained and tested five different models including KNN, Conv1D, XGBoost, SVM and Random Forest. SVM gave the best performance on k-mer features to overcome this problem of complex computation of Position-specific scoring matrix (PSSM) </p>
-    <a class="project-link" href="#">Check it out</a>
+    <h3>Protein Active Site Prediction for Early Drug Discovery and Designing</h3>
+    <p class="project-skills">KNN &bull; Conv1D &bull; XGBoost &bull; SVM &bull; Random Forest</p>
+    <p>Adenosine triphosphate (ATP) is an essential energy compound in living organisms. Using 2-mer sequence feature vectors, five models (KNN, Conv1D, XGBoost, SVM, and Random Forest) were trained and benchmarked—with SVM achieving top performance without expensive PSSM computation.</p>
+    <a class="project-link" href="#publications" data-scroll>View Publication</a>
   </div>
 </div>
