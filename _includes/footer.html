@@ -1,8 +1,38 @@
 <footer class="footer">
-    <p>&copy; {{site.username}}</p>
-    <p>Build with Jekyll and <span class="love">❤</span> Komal Ilyas</a></p>
+    <p>&copy; {{ site.username }} &middot; Department of Computer Science &amp; Engineering, Texas A&amp;M University</p>
+    <p class="footer-links">
+      <a href="mailto:{{ site.email }}">Email</a> &middot;
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener noreferrer">GitHub</a> &middot;
+      <a href="{{ site.linkedin_url }}" target="_blank" rel="noopener noreferrer">LinkedIn</a> &middot;
+      <a href="{{ site.spies_url }}" target="_blank" rel="noopener noreferrer">SPIES Lab</a> &middot;
+      <a href="{{ site.cares_url }}" target="_blank" rel="noopener noreferrer">CARES Lab</a>
+    </p>
 </footer>
-<script src="//cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
 <script src="{{ "/assets/js/sweet-scroll.min.js" | prepend: site.baseurl }}"></script>
 <script src="{{ "/assets/js/main.js" | prepend: site.baseurl }}"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var tabs = document.querySelectorAll(".res-tab");
+    var panels = document.querySelectorAll(".res-panel");
+    tabs.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var targetId = btn.getAttribute("data-target");
+        tabs.forEach(function (t) { t.classList.remove("active"); });
+        panels.forEach(function (p) { p.classList.remove("active"); });
+        btn.classList.add("active");
+        var targetEl = document.getElementById(targetId);
+        if (targetEl) targetEl.classList.add("active");
+      });
+    });
+
+    var bibBtns = document.querySelectorAll(".bib-toggle");
+    bibBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var box = document.getElementById(btn.getAttribute("data-bib"));
+        if (box) box.classList.toggle("open");
+      });
+    });
+  });
+</script>
 {% include google-analytics.html %}

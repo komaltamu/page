@@ -1,37 +1,58 @@
- <div class="user-details">
-  <h1> About </h1>
-  <p> {{site.user_description}} </p>
+<div class="user-details">
+  <span class="section-eyebrow">Profile &amp; Core Stack</span>
+  <h1>About Me</h1>
+  <p class="about-lead">{{site.user_description}}</p>
 </div>
-  <div class="user">
-    <div class="tech">
-      <h2>Build</h2>
-      <i class="devicon-html5-plain-wordmark colored"></i>
-      <i class="devicon-python-plain-wordmark colored"></i>
-      <i class="devicon-cplusplus-line colored"></i>
-      <i class="devicon-javascript-plain"></i>
-        
-  
+
+<div class="news-strip">
+  <div class="news-strip-header">
+    <i class="fa fa-bullhorn" aria-hidden="true"></i> Recent News &amp; Academic Milestones
+  </div>
+  <div class="news-grid">
+    <div class="news-item">
+      <span class="news-date">Sep 2026 &middot; IEEE BHI</span>
+      <p>Lead-author paper <strong>SleepFormer</strong> accepted at the <em>IEEE EMBS International Conference on Biomedical and Health Informatics (BHI) 2026</em>.</p>
     </div>
-    <div class="tech">
-      <h2>Code</h2>
-      <i class="devicon-tensorflow-original colored"></i>
-      <i class="devicon-pytorch-plain-wordmark colored"></i>
-      <i class="devicon-pandas-original-wordmark"></i>
-      <i class="devicon-pytorch-original"></i>
-     <i class="devicon-git-plain"></i>
-     <i class="devicon-visualstudio-plain-wordmark colored"></i>
-      
-     </div>
-   
-    <div class="tech">
-      <h2>Tools</h2>
-      <i class="devicon-git-plain"></i>
-      <i class="devicon-microsoftsqlserver-plain"></i>
-      <i class="devicon-minitab-plain colored"></i>
-      <i class="devicon-matlab-plain"></i>
-      <i class="devicon-linux-plain colored"></i>
-      <i class="devicon-jira-plain"></i>
-      
-     
-     </div>
+    <div class="news-item">
+      <span class="news-date">Apr 2026 &middot; TAMU News</span>
+      <p>Featured by <a href="{{ site.tamu_news_url }}" target="_blank" rel="noopener noreferrer">Texas A&amp;M Engineering News</a> for receiving the 3-year <strong>NSF CSGrad4Us Fellowship</strong>.</p>
+    </div>
+    <div class="news-item">
+      <span class="news-date">Mar 2026 &middot; Research</span>
+      <p>Released <a href="https://github.com/komaltamu/ACANet" target="_blank" rel="noopener noreferrer">ACANet</a> repository for autonomic-constrained single-lead ECG sleep apnea detection.</p>
+    </div>
+    <div class="news-item">
+      <span class="news-date">Fall 2025 &middot; Ph.D.</span>
+      <p>Joined <a href="{{ site.spies_url }}" target="_blank" rel="noopener noreferrer">SPIES Lab</a> (Dr. Nitesh Saxena) &amp; <a href="{{ site.cares_url }}" target="_blank" rel="noopener noreferrer">CARES Lab</a> (Dr. Irfan Khan) at Texas A&amp;M CSE.</p>
+    </div>
+  </div>
+</div>
+
+<div class="user">
+  <div class="tech">
+    <h2>Build</h2>
+    <i class="devicon-html5-plain-wordmark colored" title="HTML5"></i>
+    <i class="devicon-python-plain-wordmark colored" title="Python"></i>
+    <i class="devicon-cplusplus-line colored" title="C++"></i>
+    <i class="devicon-javascript-plain" title="JavaScript"></i>
+    <p>Python, C++, SQL, and full-stack scientific &amp; analytical systems engineering.</p>
+  </div>
+  <div class="tech">
+    <h2>Code</h2>
+    <i class="devicon-tensorflow-original colored" title="TensorFlow"></i>
+    <i class="devicon-pytorch-plain-wordmark colored" title="PyTorch"></i>
+    <i class="devicon-pandas-original-wordmark" title="Pandas"></i>
+    <i class="devicon-git-plain" title="Git"></i>
+    <i class="devicon-visualstudio-plain-wordmark colored" title="VS Code"></i>
+    <p>PyTorch, TensorFlow, Transformers, Adversarial ML, Multi-Scale CNNs &amp; Signal DSP.</p>
+  </div>
+  <div class="tech">
+    <h2>Tools</h2>
+    <i class="devicon-microsoftsqlserver-plain" title="SQL Server"></i>
+    <i class="devicon-minitab-plain colored" title="Minitab"></i>
+    <i class="devicon-matlab-plain" title="MATLAB"></i>
+    <i class="devicon-linux-plain colored" title="Linux"></i>
+    <i class="devicon-jira-plain" title="Jira"></i>
+    <p>AWS, Microsoft Azure, Apache Spark, MATLAB, Docker, Linux &amp; PhysioNet Toolkits.</p>
+  </div>
 </div>
