@@ -13,19 +13,6 @@
 <script src="{{ "/assets/js/main.js" | prepend: site.baseurl }}"></script>
 <script>
   document.addEventListener("DOMContentLoaded", function () {
-    var tabs = document.querySelectorAll(".res-tab");
-    var panels = document.querySelectorAll(".res-panel");
-    tabs.forEach(function (btn) {
-      btn.addEventListener("click", function () {
-        var targetId = btn.getAttribute("data-target");
-        tabs.forEach(function (t) { t.classList.remove("active"); });
-        panels.forEach(function (p) { p.classList.remove("active"); });
-        btn.classList.add("active");
-        var targetEl = document.getElementById(targetId);
-        if (targetEl) targetEl.classList.add("active");
-      });
-    });
-
     var bibBtns = document.querySelectorAll(".bib-toggle");
     bibBtns.forEach(function (btn) {
       btn.addEventListener("click", function () {
